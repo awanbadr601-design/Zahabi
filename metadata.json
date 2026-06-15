@@ -1,0 +1,6 @@
+{
+  "name": "Al.Rayyan Academy",
+  "description": "Al.Rayyan Academy management database app for tracking student attendance, grades, classes, fee payments, and teacher performance metrics securely with Gemini AI Insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
